@@ -6,6 +6,6 @@
     <RootNamespace>MyNAS_YamlConvert</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="YamlDotNet" Version="9.1.4"/>
+    <PackageReference Include="YamlDotNet" Version="18.1.2"/>
   </ItemGroup>
 </Project>
